@@ -40,6 +40,6 @@
         "@vitejs/plugin-react": "^6.2.1",
         "smol-toml": "1.6.0",
         "typescript": "5.9.3",
-        "vite": "^8.3.5"
+        "vite": "^8.3.7"
     }
 }
